@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "id": "one-click-join",
+  "version": "1.4.0+1.20.1-unofficial.1",
+  "name": "One Click Join (UNOFFICIAL)",
+  "description": "Instantly join your last Minecraft server from the main menu!",
+  "authors": [
+    "Caoimhe"
+  ],
+  "contact": {
+    "sources": "https://github.com/JustHari01/OneClickJoin-1.20.1-Fabric-Backport"
+  },
+  "license": "MIT",
+  "icon": "assets/one-click-join/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.caoimhe.oneclickjoin.OneClickJoin"
+    ]
+  },
+  "mixins": [
+    "one-click-join.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  },
+  "contributors": [
+    "JustHari01"
+  ]
+}
