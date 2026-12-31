@@ -8,4 +8,3 @@ Install Fabric Loader 0.16.14 or later and Fabric API for Minecraft 1.20.1 on th
 
 Build with Gradle 8.14.3 and JDK 21 using `gradle build`. The Fabric sources target Java 17 and use the Minecraft 1.20.1 connection screen, button rendering and texture APIs.
 
-AI tools assisted with porting, testing and documentation.
